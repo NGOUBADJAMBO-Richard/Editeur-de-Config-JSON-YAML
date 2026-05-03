@@ -1,0 +1,21 @@
+app:
+  name: Demo Config
+  port: 3000
+  debug: false
+  tags:
+    - yaml
+    - zod
+
+database:
+  host: localhost
+  port: 5432
+  poolSize: 10
+  replicas:
+    - replica-1
+
+features:
+  betaMode: false
+  retryDelaysMs:
+    - 250
+    - 500
+    - 1000
